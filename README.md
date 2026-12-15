@@ -24,6 +24,10 @@
   trending GitHub repositories with clear, natural Uzbek summaries.
 </p>
 
+<p align="center">
+  <img src="./assets/profile.jpg" width="320" alt="Behruz — Full-Stack Web Developer" />
+</p>
+
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
